@@ -1,4 +1,6 @@
-## Pump.fun JS Substreams Application
+# Pump.fun JS Substreams Application
+
+JS App for plotting Pump.fun token price data.
 
 This is a NextJS sample application using the **Substream JS** library to consume data from the **Pump.fun program in Solana Mainnet**.
 
@@ -16,13 +18,15 @@ The application uses the basic template provided by the [create-next-app](https:
 npm install
 ```
 
-1. Open the `constants.js` file, all the configuration variables of the application. Then, update the `TOKEN` variable with your Subtreams API token. If you have previously run the Substreams CLI, you can find the token at the `$SUBSTREAMS_API_TOKEN` environment variable of your system.
+2. Set your Substreams API token (get it from https://thegraph.market):
+   - Option A: Set the environment variable `SUBSTREAMS_TOKEN`
+   - Option B: The app will prompt you to enter the token when you run it
 
-```javascript
-const TOKEN = "<SUBSTREAMS-TOKEN>"
+```bash
+export SUBSTREAMS_TOKEN="your-token-here"
 ```
 
-1. You can run the application just like a normal NextJS application:
+3. Run the application:
 
 ```bash
 npm run dev
