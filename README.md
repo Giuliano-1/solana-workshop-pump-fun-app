@@ -19,11 +19,11 @@ npm install
 ```
 
 2. Set your Substreams API token (get it from https://thegraph.market):
-   - Option A: Set the environment variable `SUBSTREAMS_TOKEN`
-   - Option B: The app will prompt you to enter the token when you run it
+   - Create a `.env.local` file in the root directory
+   - Add your token to the file:
 
 ```bash
-export SUBSTREAMS_TOKEN="your-token-here"
+NEXT_PUBLIC_SUBSTREAMS_TOKEN=your-jwt-token-here
 ```
 
 3. Run the application:

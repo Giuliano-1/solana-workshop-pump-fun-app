@@ -130,9 +130,9 @@ export default function Home() {
   }
 
   if (!TOKEN) {
-    return <div style={{ color: 'black' }}>
+    return <div style={{ color: 'white', padding: '20px' }}>
       <h3>Please, get a Substreams token in https://thegraph.market before streaming data!</h3>
-      <div>Once you have the token, go to <i>/src/substreams/constants.ts</i> and replace the <i>TOKEN</i> variable with your actual authentication token.</div>
+      <div>Once you have the token, add it to your .env.local file as NEXT_PUBLIC_SUBSTREAMS_TOKEN</div>
     </div>
   }
 
